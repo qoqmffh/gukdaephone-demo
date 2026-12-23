@@ -1,0 +1,1 @@
+import{n as e}from"./index-B_9l1AMA.js";var t=e(),n=`./brand/logo_korea.png`;function r({size:e=32,tone:r=`ink`,className:i=``}){return(0,t.jsxs)(`span`,{className:`gd-logo gd-logo-${r} ${i}`,style:{fontSize:e},role:`img`,"aria-label":`국대폰`,children:[(0,t.jsx)(`img`,{src:n,alt:``,"aria-hidden":!0}),(0,t.jsx)(`span`,{"aria-hidden":!0,children:`국대폰`})]})}export{r as t};
